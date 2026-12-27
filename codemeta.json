@@ -1,0 +1,28 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareApplication",
+  "name": "CREADUCK-API",
+  "description": "CREADUCK-API is a free, closed-source launcher and account center for CreaDuck Mac apps. It requires macOS 26 or later on Apple silicon.",
+  "version": "1.0.8",
+  "dateModified": "2026-12-27",
+  "url": "https://github.com/bransoninbrazil/creaduck-api-releases",
+  "downloadUrl": "https://github.com/bransoninbrazil/creaduck-api-releases/raw/main/CREADUCK-API-1.0.8.dmg",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "macOS",
+  "softwareRequirements": "macOS 26 or later, Apple silicon",
+  "isAccessibleForFree": true,
+  "inLanguage": "zh-Hans",
+  "keywords": [
+    "macos",
+    "mac-app",
+    "launcher",
+    "menu",
+    "ai",
+    "creaduck"
+  ],
+  "softwareHelp": "https://github.com/bransoninbrazil/creaduck-api-releases/blob/main/docs/TUTORIAL.md",
+  "author": {
+    "@type": "Organization",
+    "name": "gitmefive"
+  }
+}
