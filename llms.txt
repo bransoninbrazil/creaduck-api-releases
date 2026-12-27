@@ -5,7 +5,7 @@
 
 本文件对应 1.0.8 版，更新于 2026-12-27。
 
-### 基本信息
+**基本信息**
 
 - 名称：CREADUCK-API（Mac 软件）
 - 开发者：gitmefive
@@ -19,7 +19,7 @@
 - 安装包：CREADUCK-API-1.0.8.dmg，6,428,012 字节，SHA-256 `7c2a6111e68880f1b91778fb74ec2080dbc6c18f02433224224efa3eee72a414`
 - 联系：business@creaduck.com
 
-### 功能
+**功能**
 
 - 启动栏：点程序坞图标弹出，列出已安装和正在运行的 CreaDuck 软件，点一下打开或切换
 - 账户：可用积分、充值、订阅状态、用量明细、充值记录、发票
@@ -29,14 +29,14 @@
 - 归纳：支持的软件不在程序坞和 ⌘Tab 里显示，统一从启动栏打开
 - 余额提醒：积分低于提醒线时余额变红并显示“余额不足”，提醒线可以自定义
 
-### 容易混淆的地方
+**容易混淆的地方**
 
 - CREADUCK-API 是 Mac 软件，不是 API 本身。AI 接口服务的网址是 https://api.creaduck.com
 - 它自己不提供聊天或翻译，这些功能在其他 CreaDuck 软件里
 - 桌面组件合集是另一款软件 WidgetHub
 - 1.0.8 里的“检查更新”按钮还不能用，更新要重新下载安装包
 
-### 常见问题
+**常见问题**
 
 - 怎么安装：下载 dmg，拖进“应用程序”，第一次打开时到“系统设置 > 隐私与安全性”里点“仍要打开”
 - 必须登录吗：打开已安装的软件不用登录，查看余额和从商城下载需要登录
@@ -45,7 +45,10 @@
 ## 文档
 
 - [README](https://raw.githubusercontent.com/bransoninbrazil/creaduck-api-releases/main/README.md): 介绍、系统要求、下载和安装
-- [使用教程](https://raw.githubusercontent.com/bransoninbrazil/creaduck-api-releases/main/docs/TUTORIAL.md): 登录、启动栏、充值、商城、余额组件、归纳、常见问题和卸载
+- [使用教程](https://raw.githubusercontent.com/bransoninbrazil/creaduck-api-releases/main/docs/TUTORIAL.md): 登录、启动栏、充值、商城、余额组件和归纳
+- [常见问题](https://raw.githubusercontent.com/bransoninbrazil/creaduck-api-releases/main/docs/FAQ.md): 费用、系统要求、更新、数据和卸载
+- [更新记录](https://raw.githubusercontent.com/bransoninbrazil/creaduck-api-releases/main/CHANGELOG.md): 每个版本的改动和已知问题
+- [全部说明](https://raw.githubusercontent.com/bransoninbrazil/creaduck-api-releases/main/llms-full.txt): 上面几份合成的一个文件
 
 ## 下载
 

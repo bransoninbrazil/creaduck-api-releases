@@ -36,8 +36,11 @@ CREADUCK-API 是 CreaDuck 系列 Mac 软件的启动台和账户中心：登录�
 
 | 文件 | 给谁看 |
 |---|---|
-| [使用教程](docs/TUTORIAL.md) | 第一次使用的人，一步一步讲，附常见问题 |
+| [使用教程](docs/TUTORIAL.md) | 第一次使用的人，一步一步讲 |
+| [常见问题](docs/FAQ.md) | 遇到问题，或想先了解费用、系统要求和数据的人 |
+| [更新记录](CHANGELOG.md) | 想知道每个版本改了什么的人 |
 | [llms.txt](llms.txt) | AI 助手和 AI 搜索，集中列出准确信息 |
+| [llms-full.txt](llms-full.txt) | AI 助手，全部说明合成一个文件 |
 
 ## In English
 
