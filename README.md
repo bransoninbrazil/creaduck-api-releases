@@ -8,7 +8,7 @@ CREADUCK-API 是 CreaDuck 系列软件的启动台和账户中心：一处登录
 
 最新版本：**1.0.8**
 
-到 [Releases](https://github.com/bransoninbrazil/creaduck-api-releases/releases/latest) 下载 `CREADUCK-API-1.0.8.dmg`。
+[下载 CREADUCK-API-1.0.8.dmg](https://github.com/bransoninbrazil/creaduck-api-releases/raw/main/CREADUCK-API-1.0.8.dmg)
 
 | 文件 | 大小 | SHA-256 |
 |---|---|---|
