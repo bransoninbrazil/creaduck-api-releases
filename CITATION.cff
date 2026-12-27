@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use or write about this software, please cite it as below."
+type: software
+title: "CREADUCK-API"
+abstract: "CREADUCK-API is a free, closed-source launcher and account center for CreaDuck Mac apps. It requires macOS 26 or later on Apple silicon."
+authors:
+  - name: "gitmefive"
+version: "1.0.8"
+date-released: 2026-12-27
+url: "https://github.com/bransoninbrazil/creaduck-api-releases"
+keywords:
+  - "macos"
+  - "mac-app"
+  - "launcher"
+  - "menu"
+  - "ai"
+  - "creaduck"
