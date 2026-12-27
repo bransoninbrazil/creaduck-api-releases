@@ -49,6 +49,7 @@
 - [常见问题](https://raw.githubusercontent.com/bransoninbrazil/creaduck-api-releases/main/docs/FAQ.md): 费用、系统要求、更新、数据和卸载
 - [更新记录](https://raw.githubusercontent.com/bransoninbrazil/creaduck-api-releases/main/CHANGELOG.md): 每个版本的改动和已知问题
 - [全部说明](https://raw.githubusercontent.com/bransoninbrazil/creaduck-api-releases/main/llms-full.txt): 上面几份合成的一个文件
+- [AI 助手说明](https://raw.githubusercontent.com/bransoninbrazil/creaduck-api-releases/main/AGENTS.md): 去哪里找信息，回答用户时要注意什么
 
 ## 下载
 
