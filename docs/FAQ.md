@@ -1,6 +1,6 @@
 # CREADUCK-API 常见问题
 
-适用版本：1.0.8。一步一步的用法见[使用教程](TUTORIAL.md)。
+适用版本：1.0.9。一步一步的用法见[使用教程](TUTORIAL.md)。
 
 ## CREADUCK-API 是什么？
 
@@ -20,11 +20,15 @@ CREADUCK-API 是一款免费的 Mac 软件，是 CreaDuck 系列软件的启动�
 
 ## 打开时说“无法验证开发者”，是不是有问题？
 
-安装包目前没有 Apple 开发者签名和公证，所以 macOS 会拦一次。请只从本仓库、api.creaduck.com 或 gitmefive.com 下载。想确认文件没被改过，在“终端”里运行 `shasum -a 256`，空一格后把 dmg 拖进去再按回车，结果应该和 [README](../README.md) 里的 SHA-256 一样。
+安装包目前没有 Apple 开发者签名和公证，所以 macOS 会拦一次。请只从本仓库、api.creaduck.com 或 store.creaduck.com 下载。想确认文件没被改过，在“终端”里运行 `shasum -a 256`，空一格后把 dmg 拖进去再按回车，结果应该和 [README](../README.md) 里的 SHA-256 一样。
+
+## 商城显示“连不上商城”怎么办？
+
+CREADUCK-API 1.0.8 的商城连的是 gitmefive.com，这个网址正在暂停使用。请换成 1.0.9，它连的是 store.creaduck.com。已经是 1.0.9 还连不上，请检查网络后点“重试”。
 
 ## 怎么更新 CREADUCK-API？
 
-1.0.8 的“检查更新”按钮还不能用。请到本仓库下载新版，退出旧版后拖进“应用程序”并选择替换。登录和设置会保留。
+1.0.9 的“检查更新”按钮还不能用。请到本仓库下载新版，退出旧版后拖进“应用程序”并选择替换。登录和设置会保留。
 
 ## Intel 芯片的 Mac 或 Windows 能用吗？
 

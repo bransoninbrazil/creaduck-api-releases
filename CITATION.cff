@@ -5,8 +5,8 @@ title: "CREADUCK-API"
 abstract: "CREADUCK-API is a free, closed-source launcher and account center for CreaDuck Mac apps. It requires macOS 26 or later on Apple silicon."
 authors:
   - name: "gitmefive"
-version: "1.0.8"
-date-released: 2026-12-27
+version: "1.0.9"
+date-released: 2026-12-30
 url: "https://github.com/bransoninbrazil/creaduck-api-releases"
 keywords:
   - "macos"
