@@ -1,10 +1,10 @@
 # CREADUCK-API 使用教程
 
-适用版本：1.0.9。需要 macOS 26 或更新版本、Apple 芯片的 Mac。
+适用版本：1.0.11。需要 macOS 26 或更新版本、Apple 芯片的 Mac。
 
 ## 一、安装和第一次打开
 
-1. [下载安装包](https://github.com/bransoninbrazil/creaduck-api-releases/raw/main/CREADUCK-API-1.0.9.dmg)，双击打开，把 CREADUCK-API 拖进“应用程序”。
+1. [下载安装包](https://github.com/bransoninbrazil/creaduck-api-releases/raw/main/CREADUCK-API-1.0.11.dmg)，双击打开，把 CREADUCK-API 拖进“应用程序”。
 2. 在“应用程序”里打开它。如果 macOS 提示无法验证开发者，先关掉提示，打开“系统设置 > 隐私与安全性”，往下找到 CREADUCK-API，点“仍要打开”。这一步只做一次。
 3. 出现“使用 CREADUCK-API 前请确认”时，可以点开协议查看，然后点“同意并开始”。选“退出”软件会关闭，不会联网。
 
@@ -23,7 +23,7 @@
 
 - **顶部**：积分余额、“充值”和“gitmefive商城”。
 - **全部装机软件**：点一下展开，显示这台 Mac 上已安装的 CreaDuck 软件。
-- **正在运行**：点图标切换到那个软件。
+- **正在运行**：点图标切换到那个软件。新打开的 CreaDuck 软件会自动出现，不用重启 CREADUCK-API。
 
 几个小技巧：
 
@@ -42,6 +42,8 @@
 - **用量明细**：每次调用用了哪个软件、哪个模型、消耗多少积分，可以按时间、软件和模型筛选。
 - **充值与发票**：充值记录、余额流水和发票。
 - **API 与文档**：接口地址和你的密钥。这里只显示密钥末四位，创建、停用和删除要到网页上操作。
+
+用紫罗兰日记或恩尼格玛日记登录时，CREADUCK-API 会弹出窗口，写明要使用的账号。点“允许”才会登录，日记里的 AI 功能按用量扣这个账号的积分。
 
 ## 五、gitmefive 商城
 
