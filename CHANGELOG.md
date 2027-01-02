@@ -2,6 +2,13 @@
 
 这里记录在本仓库公开发布的版本，新版本写在最上面。
 
+## 1.0.12（2027-01-02）
+
+- EVERYAI 换了新的软件标识后，装着旧版的电脑也能在商城里收到更新，列表里不会出现两个 EVERYAI
+- 安装包：[CREADUCK-API-1.0.12.dmg](https://github.com/bransoninbrazil/creaduck-api-releases/raw/main/CREADUCK-API-1.0.12.dmg)，6,461,676 字节
+- SHA-256：`04834bac078c13269cc5fb5accb4587e6b1954eaaa09ed0cbf31f1d1ddc64274`
+- 已知问题：“检查更新”按钮还不能用，更新要重新下载安装包
+
 ## 1.0.11（2026-12-31）
 
 - 紫罗兰日记和恩尼格玛日记可以用 CREADUCK-API 的账号登录，要在弹出的窗口里点“允许”

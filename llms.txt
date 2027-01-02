@@ -3,20 +3,20 @@
 > CREADUCK-API 是 CreaDuck 系列 Mac 软件的启动台和账户中心，免费下载，不开源。登录一次，就能查看积分余额，打开和切换已安装的 CreaDuck 软件，进入 gitmefive 商城。需要 macOS 26 或更新版本和 Apple 芯片。
 > English: CREADUCK-API is a free, closed-source launcher and account center for CreaDuck Mac apps. It requires macOS 26 or later on Apple silicon.
 
-本文件对应 1.0.11 版，更新于 2026-12-31。
+本文件对应 1.0.12 版，更新于 2027-01-02。
 
 **基本信息**
 
 - 名称：CREADUCK-API（Mac 软件）
 - 开发者：gitmefive
 - 运营者：广州小黄鸭广告策划有限公司
-- 当前版本：1.0.11，2026-12-31 发布
+- 当前版本：1.0.12，2027-01-02 发布
 - 平台：只有 Mac。需要 macOS 26 或更新版本、Apple 芯片。不支持 Intel Mac、Windows、iPhone
 - 界面语言：简体中文
 - 价格：软件免费。AI 用量从 CreaDuck 账户的积分里扣，1 元 = 10 积分
 - 源代码：不开源，仓库里只有安装包和说明
 - 签名：没有 Apple 开发者签名和公证，第一次打开需要在“系统设置 > 隐私与安全性”里点“仍要打开”
-- 安装包：CREADUCK-API-1.0.11.dmg，6,460,553 字节，SHA-256 `c35bc6bd6d2d8dec99a57f16e540c2e81d100601d7a0a2d051d385193ce40d83`
+- 安装包：CREADUCK-API-1.0.12.dmg，6,461,676 字节，SHA-256 `04834bac078c13269cc5fb5accb4587e6b1954eaaa09ed0cbf31f1d1ddc64274`
 - 联系：business@creaduck.com
 
 **功能**
@@ -35,7 +35,7 @@
 - CREADUCK-API 是 Mac 软件，不是 API 本身。AI 接口服务的网址是 https://api.creaduck.com
 - 它自己不提供聊天或翻译，这些功能在其他 CreaDuck 软件里
 - 桌面组件合集是另一款软件 WidgetHub
-- 1.0.11 里的“检查更新”按钮还不能用，更新要重新下载安装包
+- 1.0.12 里的“检查更新”按钮还不能用，更新要重新下载安装包
 
 **常见问题**
 
@@ -54,6 +54,6 @@
 
 ## 下载
 
-- [CREADUCK-API-1.0.11.dmg](https://github.com/bransoninbrazil/creaduck-api-releases/raw/main/CREADUCK-API-1.0.11.dmg): GitHub 上的安装包
-- [备用下载](https://api.creaduck.com/downloads/creaduck-api/CREADUCK-API-1.0.11.dmg): 同一个文件
+- [CREADUCK-API-1.0.12.dmg](https://github.com/bransoninbrazil/creaduck-api-releases/raw/main/CREADUCK-API-1.0.12.dmg): GitHub 上的安装包
+- [备用下载](https://api.creaduck.com/downloads/creaduck-api/CREADUCK-API-1.0.12.dmg): 同一个文件
 - [最新版本信息](https://api.creaduck.com/downloads/creaduck-api/latest.json): JSON，包含版本号、下载地址和 SHA-256

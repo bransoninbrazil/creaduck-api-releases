@@ -1,10 +1,10 @@
 # CREADUCK-API 使用教程
 
-适用版本：1.0.11。需要 macOS 26 或更新版本、Apple 芯片的 Mac。
+适用版本：1.0.12。需要 macOS 26 或更新版本、Apple 芯片的 Mac。
 
 ## 一、安装和第一次打开
 
-1. [下载安装包](https://github.com/bransoninbrazil/creaduck-api-releases/raw/main/CREADUCK-API-1.0.11.dmg)，双击打开，把 CREADUCK-API 拖进“应用程序”。
+1. [下载安装包](https://github.com/bransoninbrazil/creaduck-api-releases/raw/main/CREADUCK-API-1.0.12.dmg)，双击打开，把 CREADUCK-API 拖进“应用程序”。
 2. 在“应用程序”里打开它。如果 macOS 提示无法验证开发者，先关掉提示，打开“系统设置 > 隐私与安全性”，往下找到 CREADUCK-API，点“仍要打开”。这一步只做一次。
 3. 出现“使用 CREADUCK-API 前请确认”时，可以点开协议查看，然后点“同意并开始”。选“退出”软件会关闭，不会联网。
 
