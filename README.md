@@ -4,19 +4,19 @@ CREADUCK-API 是 CreaDuck 系列 Mac 软件的启动台和账户中心：登录�
 
 - **适合谁**：正在用 CreaDuck 系列软件或 CreaDuck AI 接口的 Mac 用户。
 - **系统要求**：macOS 26 或更新版本，Apple 芯片。
-- **当前版本**：1.0.11（2026-12-31）。界面为简体中文。
+- **当前版本**：1.0.12（2027-01-02）。界面为简体中文。
 - **费用**：下载和安装免费。AI 用量按 CreaDuck 账户里的积分扣除，1 元 = 10 积分。
 - **源代码**：不开源。本仓库只放安装包和说明，没有源代码。
 
 ## 下载
 
-[下载 CREADUCK-API-1.0.11.dmg](https://github.com/bransoninbrazil/creaduck-api-releases/raw/main/CREADUCK-API-1.0.11.dmg)
+[下载 CREADUCK-API-1.0.12.dmg](https://github.com/bransoninbrazil/creaduck-api-releases/raw/main/CREADUCK-API-1.0.12.dmg)
 
-备用地址：[api.creaduck.com](https://api.creaduck.com/downloads/creaduck-api/CREADUCK-API-1.0.11.dmg)，两处是同一个文件。
+备用地址：[api.creaduck.com](https://api.creaduck.com/downloads/creaduck-api/CREADUCK-API-1.0.12.dmg)，两处是同一个文件。
 
 | 文件 | 大小 | SHA-256 |
 |---|---|---|
-| CREADUCK-API-1.0.11.dmg | 6,460,553 字节 | `c35bc6bd6d2d8dec99a57f16e540c2e81d100601d7a0a2d051d385193ce40d83` |
+| CREADUCK-API-1.0.12.dmg | 6,461,676 字节 | `04834bac078c13269cc5fb5accb4587e6b1954eaaa09ed0cbf31f1d1ddc64274` |
 
 ## 安装
 
